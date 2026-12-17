@@ -230,3 +230,13 @@ publish/
 
 # Server side files
 server/*
+node_modules/
+target/
+build/
+dist/
+out/
+.venv/
+venv/
+__pycache__/
+.parcel-cache/
+.eslintcache
